@@ -1,0 +1,1 @@
+import{r}from"./vendor-729d4b68.js";const c=(t=.1)=>{const[n,i]=r.useState(!1),[e,o]=r.useState(null);return r.useEffect(()=>{if(!e)return;const s=new IntersectionObserver(([u])=>{u.isIntersecting&&(i(!0),s.unobserve(e))},{threshold:t});return s.observe(e),()=>{e&&s.unobserve(e)}},[e,t]),{isVisible:n,ref:o}};export{c as u};
